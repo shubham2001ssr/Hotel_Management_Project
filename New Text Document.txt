@@ -1,0 +1,2 @@
+INSERT INTO admin (adminid, password, empid) VALUES
+('testadmin', 'testpass', '12345')
